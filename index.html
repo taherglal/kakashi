@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kakashi Team</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap">
+    <link rel="stylesheet" href="css/master.css">
+</head>
+
+<body>
+    <!-- start setting box -->
+        <div class="settings-box">
+            <div class="toggle-settings">
+                <i class="fa-solid fa-gear gear"></i>
+            </div>
+            <div class="settings-container">
+                <div class="option-box">
+                    <h4>colors</h4>
+                    <ul class="color-list">
+                        <li class="active" data-color="#FF9800"></li>
+                        <li data-color="#E91E63"></li>
+                        <li data-color="#009688"></li>
+                        <li data-color="#03A9F4"></li>
+                        <li data-color="#4cAF50"></li>
+                    </ul>
+                </div>
+                <div class="option-box">
+                    <h4>Random Background</h4>
+                    <div class="random-backgrounds">
+                        <span class="yes active" data-background="yes">Yes</span>
+                        <span class="no" data-background="no">No</span>
+                    </div>
+                </div>
+                <div class="option-box">
+                    <h4>Show Bullets</h4>
+                    <div class="bullets-Option">
+                        <span class="yes active" data-display="show">Yes</span>
+                        <span class="no" data-display="hide">No</span>
+                    </div>
+                </div>
+                <button class="Reset-option">Reset-option</button>
+            </div>
+        </div>
+
+    <!-- End setting box -->
+
+     <!-- start Nav Bullets  -->
+      <div class="nav-bullets">
+            <div class="bullet" data-section=".about-us">
+                <div class="tooltip">About us</div>
+            </div>
+            <div class="bullet" data-section=".skills">
+                <div class="tooltip">our skills</div>
+            
+            </div>
+            <div class="bullet" data-section=".gallery">
+                <div class="tooltip">our Gallery</div>
+
+            </div>
+            <div class="bullet" data-section=".timeline">
+                <div class="tooltip">Timeline</div>
+
+            </div>
+            <div class="bullet" data-section=".Features">
+                <div class="tooltip">Features</div>
+
+            </div>
+            <div class="bullet" data-section=".testimonials">
+                <div class="tooltip">Testimonials</div>
+
+            </div>
+      </div>
+     <!-- End Nav Bullets  -->
+
+    <!-- start Landing Page -->
+    <div class="landing-page">
+        <div class="overlay"> </div>
+        <div class="container">
+                <div class="header-area">
+                    <div class="logo">kakashi Team</div>
+                    <div class="links-container">
+                        <ul class="links">
+                            <li><a href="#" data-section=".about-us">About</a> </li>
+                            <li><a href="#" data-section=".skills">Skills</a></li>
+                            <li><a href="#" data-section=".gallery">Gallery</a></li>
+                            <li><a href="#" data-section=".timeline">Timeline</a></li>
+                            <li><a href="#" data-section=".Features">Features</a></li>
+                            <li><a href="#" data-section=".testimonials">Testimonials</a></li>
+                        </ul>
+                        <button class="toggle-menu">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+        </div>
+        <div class="introduction-text">
+            <h1>We Are<span> shinobi</span> of Konoha</h1>
+            <p>we are the Kakashi Group — United by purpose, driven by strength. 
+                Inspired by the wisdom of our leader and the courage of our path, we face every challenge with calm
+                minds and sharp resolve.
+                Loyalty. Growth. Teamwork. This is our ninja way.</p>
+        </div>
+    </div>
+    <!-- End Landing Page -->
+
+     <!--start About US  -->
+    <div class="container">
+        <div class="about-us">
+            <div class="info-box">
+                <h2>About Us</h2>
+                <p>A. "Naruto and Sasuke's friendship is not just a bond — it's a battle-scarred connection forged through pain, rivalry, and understanding.
+                They started as rivals, walking opposite paths, yet deep down, they shared the same loneliness, the same emptiness.
+                </p>
+                <p>B. "Where one sought recognition, the other was consumed by revenge.
+                But in every clash, every tear, and every moment of silence between them, their hearts spoke louder than words."</p>
+
+            </div>
+            <div class="image-box">
+                <img src="img/about-us.png" alt="">
+            </div>
+        </div>
+    </div>
+    <!--End About US  -->
+
+    <!-- start Our skills -->
+    <div class="skills">
+        <div class="container">
+            <h2>our skills</h2>
+            <div class="skills-box">
+                <div class="skill-name">HTML</div>
+                <div class="skill-progress">
+                    <span data-progress="80%"></span>
+                </div>
+            </div>
+            <div class="skills-box">
+                <div class="skill-name">CSS</div>
+                <div class="skill-progress">
+                    <span data-progress="70%"></span>
+                </div> 
+            </div>
+            <div class="skills-box">
+                <div class="skill-name">Javascript</div>
+                <div class="skill-progress">
+                    <span data-progress="90%"></span>
+                </div>
+            </div>
+            <div class="skills-box">
+                <div class="skill-name">Python</div>
+                <div class="skill-progress">
+                    <span data-progress="90%"></span>
+                </div>
+            </div>
+            <div class="skills-box">
+                <div class="skill-name">PHP</div>
+                <div class="skill-progress">
+                    <span data-progress="60%"></span>
+                </div>
+            </div>
+            <div class="skills-box">
+                <div class="skill-name">MySQL</div>
+                <div class="skill-progress">
+                    <span data-progress="75%"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Our skills -->
+     <!-- start gallery -->
+      <div class="gallery">
+        <div class="container">
+            <h2>Our Gallery </h2>
+            <div class="images-box">
+                <img src="img/14.jpg" alt="Image One">
+                <img src="img/24.jpg" alt="Image Two">
+                <img src="img/32.jpg" alt="Image Three">
+                <img src="img/15.jpg" alt="Image Four">
+                <img src="img/26.jpg" alt="Image Five">
+                <img src="img/09.jpg" alt="">
+                <img src="img/10.jpg" alt="">
+                <img src="img/11.jpg" alt="">
+                <img src="img/13.jpg" alt="">
+                <img src="img/12.jpg" alt="">
+                <img src="img/16.jpg" alt="">
+                <img src="img/17.jpg" alt="">
+                <img src="img/18.jpg" alt="">
+                <img src="img/20.jpg" alt="">
+                <img src="img/21.jpg" alt="">
+                <img src="img/23.jpg" alt="">
+                <img src="img/25.jpg" alt="">
+                <img src="img/27.jpg" alt="">
+                <img src="img/28.jpg" alt="">
+                <img src="img/30.jpg" alt="">
+                <img src="img/31.jpg" alt="">
+            </div>
+        </div>
+      </div>
+     <!-- End gallery -->
+      <!-- start Timeline -->
+       <div class="timeline">
+        <div class="heading"><h2>Timeline</h2></div>
+            
+            <div class="container">
+                <div class="timeline-content">
+                    <div class="year">2018</div>
+                    <div class="left">
+                        <div class="content">
+                            <h3>Testing Heading</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum itaque porro illo id deleniti, vel quasi quas excepturi reprehenderit eveniet quia esse officiis est ex error dolorum odio eum! Dolorum?</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <div class="right">
+                        <div class="content">
+                            <h3>Testing Heading</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum itaque porro illo id deleniti, vel quasi quas excepturi reprehenderit eveniet quia esse officiis est ex error dolorum odio eum! Dolorum?</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                     <div class="year">2019</div>
+                    <div class="left">
+                        <div class="content">
+                            <h3>Testing Heading</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum itaque porro illo id deleniti, vel quasi quas excepturi reprehenderit eveniet quia esse officiis est ex error dolorum odio eum! Dolorum?</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                     <div class="right">
+                        <div class="content">
+                            <h3>Testing Heading</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum itaque porro illo id deleniti, vel quasi quas excepturi reprehenderit eveniet quia esse officiis est ex error dolorum odio eum! Dolorum?</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+
+            </div>
+       </div>
+      <!-- End Timeline -->
+       <!-- Start Features -->
+        <div class="Features">
+            <h2>Our Features</h2>
+            <div class="container">
+                <div class="feat-container">
+                        <div class="feat-box">
+                        <img src="img/naruto-icon-01.png" alt="">
+                        <h4>Sage of the Six Paths Naruto</h4>
+                        <p>Radiating divine energy and immense power, this image captures Naruto in his ultimate form—Sage of the Six Paths mode—surrounded by Truth-Seeking Orbs. His fierce expression and glowing aura symbolize the strength.</p>
+                    </div>
+                    <div class="feat-box">
+                        <img src="img/naruto-icon-02.png" alt="">
+                        <h4>Young Naruto  Look</h4>
+                        <p>Narutoeyes and a confident smile, this portrait reflects the pure spirit of young Naruto Uzumaki. Set against a fiery backdrop, his gaze is filled with hope, resilience, and the unbreakable will to never give up—no matter the odds. </p>
+                    </div>
+                    <div class="feat-box">
+                        <img src="img/naruto-icon-03.png" alt="">
+                        <h4>Naruto Jumps Into Action</h4>
+                        <p>Naruto leaps from the folder with a peace sign, ready to tackle anything that comes his way. A playful and spirited representation of the beloved ninja, perfect for brightening up any digital workspace.</p>
+                    </div>
+                    <div class="feat-box">
+                        <img src="img/naruto-icon-04.png" alt="">
+                        <h4>Naruto's Sage of Six Paths Mode Icon</h4>
+                        <p>This icon depicts Naruto Uzumaki in his powerful Sage of Six Paths Mode, characterized by the glowing yellow chakra and unique markings. This form represents a significant power-up and a crucial moment in the Naruto: Shippuden series</p>
+                    </div>
+                    <div class="feat-box">
+                        <img src="img/naruto-icon-05.png" alt="">
+                        <h4>Team 7: Naruto Shippuden Folder Icon</h4>
+                        <p>This vibrant folder icon features the reunited Team 7—Naruto, Sasuke, and Sakura—alongside their sensei, Kakashi. The dynamic artwork and bright energy surrounding them hint at the intense battles and strong bonds that define their journey</p>
+                    </div>
+                    <div class="feat-box">
+                        <img src="img/naruto-icon-06.png" alt="">
+                        <h4>Naruto Uzumaki Headshot Icon</h4>
+                        <p>This simple yet recognizable icon presents a clean headshot of Naruto Uzumaki, highlighting his spiky blond hair, blue eyes, and signature forehead protector. It serves as a classic representation of the determined and often mischievous protagonist of the Naruto series.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+       <!-- End Features -->
+        <!-- start testimonials -->
+         <div class="testimonials">
+             <div class="container">
+                <h2>testimonials</h2>
+                <div class="ts-box">
+                    <p>iam happy with the product its amazing and i receive it</p>
+                    <div class="person-info">
+                        <img src="img/naruto-icon-01.png" alt="">
+                        <h4>Taher galal</h4>
+                        <p>small brather</p>
+                    </div>
+                </div>
+                <div class="ts-box">
+                    <p>iam happy with the product its amazing and i receive it</p>
+                    <div class="person-info">
+                        <img src="img/naruto-icon-04.png" alt="">
+                        <h4>Khaled galal</h4>
+                        <p>Big brather</p>
+                    </div>
+                </div>
+                <div class="ts-box">
+                    <p>iam happy with the product its amazing and i receive it</p>
+                    <div class="person-info">
+                        <img src="img/naruto-icon-06.png" alt="">
+                        <h4>Galal Ghaly</h4>
+                        <p>iam Father (Khaled & Taher)</p>
+                    </div>
+                </div>
+                
+            </div>
+         </div>
+        <!-- End testimonials -->
+         <!-- Start contact us -->
+          <div class="contact">
+            <div class="overlay"></div>
+            <div class="container">
+                <h2>Contact Us</h2>
+                <form action="">
+                    <div class="left">
+                        <input type="text" placeholder="your Name" name="username">
+                        <input type="number" placeholder="Your Phone" name="phone">
+                        <input type="email" placeholder="Your Email" name="Email">
+                        <input type="text" placeholder="subject" name="subject">
+                    </div>
+                    <div class="right">
+                        <textarea name="Message" placeholder="Your message"></textarea>
+                        <input type="submit" value="send">
+
+                    </div>
+                </form>
+            </div>
+          </div>
+          <div class="footer">created with Love by Taher galal</div>
+         <!-- Start contact us -->
+    <script src="js/master.js"></script>
+</body>
+
+</html>
